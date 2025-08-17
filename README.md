@@ -1,0 +1,1 @@
+This robot iterates through 50 lines of company data from an Excel file, populating it into the web application at "https://www.theautomationchallenge.com/". The challenge lies in the fact that each time the submit button is pressed, the fields change in location, size, selector, and label position, and the submit button itself also shifts in location. Using UIPath.
